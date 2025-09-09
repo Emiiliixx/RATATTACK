@@ -1,0 +1,169 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Fuentes */
+  body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #121212;
+    color: #ffffff;
+    line-height: 1.6;
+  }
+  
+  /* Header */
+  .header {
+    background-color: #000;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  
+  .logo {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 28px;
+    color: #D32F2F;
+  }
+  
+  .nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+  }
+  
+  .nav a:hover {
+    color: #D32F2F;
+  }
+  
+  /* Hero */
+  .hero {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: #1e1e1e;
+  }
+  
+  .hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #ffffff;
+  }
+  
+  .hero p {
+    margin-bottom: 30px;
+    font-size: 1.2rem;
+    color: #ccc;
+  }
+  
+  .btn-rojo {
+    background-color: #D32F2F;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  
+  .btn-rojo:hover {
+    background-color: #b71c1c;
+  }
+  
+  /* Secciones */
+  section {
+    padding: 80px 20px;
+  }
+  
+  section h2 {
+    font-family: 'Montserrat', sans-serif;
+    color: #D32F2F;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+    text-align: center;
+  }
+  
+  .problema, .solucion {
+    background-color: #1f1f1f;
+    color: #f5f5f5;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  
+  .solucion ul {
+    margin-top: 15px;
+    list-style-type: none;
+  }
+  
+  .solucion ul li {
+    padding: 8px 0;
+  }
+  
+  /* Funcionalidades */
+  .funcionalidades {
+    background-color: #2c2c2c;
+  }
+  
+  .features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  
+  .feature {
+    background-color: #1f1f1f;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #D32F2F44;
+  }
+  
+  .feature h3 {
+    color: #ffffff;
+    margin-bottom: 10px;
+  }
+  
+  /* Contacto */
+  .contacto {
+    background-color: #141414;
+    text-align: center;
+  }
+  
+  .contacto form {
+    margin-top: 20px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .contacto input,
+  .contacto textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+    background-color: #2f2f2f;
+    color: #fff;
+  }
+  
+  .contacto textarea {
+    height: 100px;
+    resize: none;
+  }
+  
+  /* Footer */
+  .footer {
+    background-color: #000;
+    color: #888;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+  }
